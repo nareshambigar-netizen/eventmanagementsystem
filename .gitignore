@@ -1,0 +1,32 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.local
+application-local.properties
+application-local.yml
+*firebase*.json
+*credentials*.json
+
+# Dependencies & build outputs
+node_modules/
+frontend/node_modules/
+frontend/dist/
+target/
+event-management-system/target/
+
+# Archives & logs
+*.zip
+*.log
+logs/
+
+# Uploads & runtime artifacts
+uploads/
+event-management-system/uploads/
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
